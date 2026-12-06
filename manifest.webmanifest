@@ -1,0 +1,17 @@
+{
+  "name": "雨の日、ふたりで次は、",
+  "short_name": "ふたりで次は",
+  "description": "雨の日に、家の中でできることをふたりで一つ決めるカードアプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#dfe6ec",
+  "theme_color": "#dfe6ec",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
